@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24 01:26:03",
+  "updated_at": "2026-12-25 17:05:31",
   "save_dir": ".",
   "utf8_console": true,
   "overwrite": true,
   "items": [
     {
-      "target": ".git-command/git-push/git-push.bat",
-      "shortcut_name": "git-push",
+      "target": ".git-command/.baidunetdisk/git-sync-baidu.bat",
+      "shortcut_name": "git-sync-baidu",
       "run_mode": "auto",
       "icon": ".git-command/.icons/github.png"
     }
